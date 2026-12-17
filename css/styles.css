@@ -755,99 +755,6 @@ h1, h2, h3, h4, h5 {
   line-height: 1.35;
 }
 
-/* Signature Arched Portrait Frame (Inspo-Elevated) */
-.arch-stage {
-  position: relative;
-  max-width: 460px;
-  margin-inline: auto;
-  width: 100%;
-}
-
-.arch-frame {
-  position: relative;
-  border-radius: 260px 260px 18px 18px;
-  overflow: hidden;
-  aspect-ratio: 4 / 4.85;
-  background: var(--navy-mid);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.42);
-}
-
-.arch-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  transition: transform 0.9s var(--ease-out);
-}
-
-.arch-stage:hover .arch-frame img {
-  transform: scale(1.04);
-}
-
-.arch-frame__ring {
-  position: absolute;
-  inset: -14px -14px 12px -14px;
-  border-radius: 274px 274px 22px 22px;
-  border: 1.5px solid rgba(247, 150, 34, 0.42);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.arch-frame__arcs {
-  position: absolute;
-  right: -24px;
-  bottom: -18px;
-  width: 180px;
-  height: 180px;
-  pointer-events: none;
-  z-index: 3;
-}
-
-.arch-stage__card {
-  position: absolute;
-  left: -26px;
-  bottom: 34px;
-  z-index: 4;
-  background: rgba(10, 18, 40, 0.94);
-  backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: var(--radius-md);
-  padding: 18px 20px 16px;
-  box-shadow: 0 20px 44px rgba(4, 9, 24, 0.45);
-  max-width: 248px;
-  overflow: hidden;
-  animation: gentleFloat 5.5s ease-in-out infinite;
-}
-
-.arch-stage__card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--orange), var(--blue));
-}
-
-.arch-stage__card-title {
-  font-family: var(--font-display);
-  font-size: 0.96rem;
-  font-weight: 700;
-  color: var(--white);
-  margin-bottom: 3px;
-}
-
-.arch-stage__card-sub {
-  font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.72);
-  line-height: 1.4;
-}
-
-@keyframes gentleFloat {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-7px); }
-}
-
 /* Interior Page Hero */
 .page-hero {
   position: relative;
@@ -2809,25 +2716,6 @@ h1, h2, h3, h4, h5 {
     border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   }
 
-  .arch-stage {
-    max-width: 390px;
-  }
-
-  .arch-frame__arcs {
-    right: -8px;
-    bottom: -10px;
-    width: 136px;
-    height: 136px;
-  }
-
-  .arch-stage__card {
-    left: 14px;
-    right: 14px;
-    bottom: 14px;
-    max-width: none;
-    animation: none;
-  }
-
   .arch-light {
     max-width: 400px;
   }
@@ -3130,19 +3018,8 @@ h1, h2, h3, h4, h5 {
 }
 
 @media (max-width: 640px) {
-  .arch-stage,
   .arch-light {
     max-width: 100%;
-  }
-
-  .arch-frame {
-    border-radius: 190px 190px 16px 16px;
-    aspect-ratio: 4 / 4.35;
-  }
-
-  .arch-frame__ring {
-    inset: -8px -8px 8px -8px;
-    border-radius: 198px 198px 20px 20px;
   }
 
   .arch-light__frame {
